@@ -456,6 +456,8 @@ When a source was already ingested and the user later sends one more quote, corr
 4. Add a short refinement entry near the top of `log.md` so later retrieval shows that the source was materially enriched after the first ingest.
 5. Keep `log.md` newest-first: fresh entries go directly under the file intro, older entries stay below in descending recency order.
 6. Keep epistemic status explicit: quote text, user-supplied context, and independently verified metadata should remain distinguishable.
+7. When adding practical instructions to an existing formal-source reference, distinguish the formal rule, narrower local instructions, and illustrative screenshot settings; preserve each source's date, scope, provenance, and currency limitations so an example is not mistaken for a universal requirement.
+8. Before claiming that health-check findings are unrelated to the change, compare a pre-edit baseline with post-edit results or inspect issue-level output for the changed files; an aggregate score alone cannot establish that no new issues were introduced.
 
 Typical case: a user remembers an important quote from a previously ingested video and wants the anti-panic framing, example profession, or argumentative role preserved.
 
