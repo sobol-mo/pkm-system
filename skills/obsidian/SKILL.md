@@ -42,6 +42,8 @@ Use `search_files` for both filename and content searches. Prefer this over `gre
 
 ## Create a note
 
+For Digital Mind PKM, use the project-owned ingest workflow for sourced knowledge rather than filing attachments as ordinary notes. Read the material before recommending storage. Start from the future retrieval question: preserve reusable concepts separately from the institution’s rules, and link each obligation, recommendation or exception to the relevant clause. If the issuer offers a complete retrievable copy and vault policy permits, record its stable identifiers and official URL instead of duplicating the binary. When the user asks what applies now, check the current version; a broken link or a newer date alone does not establish replacement. Add search aliases in the user’s languages when the canonical note language differs.
+
 Use `write_file` with the resolved absolute path and the full markdown content. Prefer this over shell heredocs or `echo` because it avoids shell quoting issues and returns structured results.
 
 ### YAML frontmatter for Obsidian properties
