@@ -40,6 +40,12 @@ Use `search_files` for both filename and content searches. Prefer this over `gre
 - For filenames, use `search_files` with `target: "files"` and a filename `pattern`.
 - For note contents, use `search_files` with `target: "content"`, the content regex as `pattern`, and `file_glob: "*.md"` when you want to restrict matches to markdown notes.
 
+Recovering a source from a remembered idea
+
+When Maxim remembers a theme rather than a title, search both source filenames and the catalogue using short phrases, synonyms and spelling variants in the likely original language. For example, try one folder as well as single workspace. Follow the source note to the transcript, associated comparison and upstream artifact. For a single long transcript line, extract short windows around matches rather than truncating the start of the line. Distinguish what the speaker demonstrated, what the current upstream release documents and what the local vault actually implements. A template hosted on GitHub does not establish version history for a downloaded personal workspace.
+
+Before judging retrieval, check actual page types, required fields and links against the canonical schema. A schema permitting project pages does not establish their presence. Distinguish a summary about a project from the authoritative requirement or decision. Report missing evidence separately from missed retrieval. Keep investigative lookups read only unless a filing or migration is requested.
+
 ## Create a note
 
 For Digital Mind PKM, use the project-owned ingest workflow for sourced knowledge rather than filing attachments as ordinary notes. Read the material before recommending storage. Start from the future retrieval question: preserve reusable concepts separately from the institution’s rules, and link each obligation, recommendation or exception to the relevant clause. If the issuer offers a complete retrievable copy and vault policy permits, record its stable identifiers and official URL instead of duplicating the binary. When the user asks what applies now, check the current version; a broken link or a newer date alone does not establish replacement. Add search aliases in the user’s languages when the canonical note language differs.
@@ -72,6 +78,10 @@ For a simple append with no stable context, `terminal` is acceptable if it is th
 Use `patch` for focused note changes when the current content gives you stable context. Prefer this over shell text rewriting.
 
 ## Graph-view hygiene for teaching and ontology work
+
+Use folders for stable document kinds, tags for independent facets such as project and domain, and typed links for evidenced relationships. Do not infer a dependency from a shared tag or add arbitrary backlinks to meet a quota.
+
+When authoring or ingesting, link the dependent claim to its governing passage using the approved vocabulary. Preserve the reason, applicability and source revision. Add consumers as they appear. Follow outgoing dependencies to assemble task context and incoming references to assess change impact. Check each consumer against the actual change before recommending edits, because a backlink indicates a review candidate, not a defect.
 
 When a vault is meant to be shown visually in Obsidian, separate navigation artifacts from ontology nodes.
 
