@@ -40,7 +40,17 @@ Use this skill when:
 - Then provide compact supporting synthesis.
 - Cite specific wiki files.
 - If there is no answer in wiki, say so explicitly.
-- If raw likely contains the missing answer, say that it exists only in raw and suggest ingest or promotion.
+Report raw evidence only after reading it. Distinguish an unavailable source from a searched source with no relevant match.
+
+External comparisons
+
+When age matters, lead with the delivery date. Match speaker, title and event edition against the official session schedule. Check the publisher page or its JSON-LD datePublished and uploadDate separately. Cite both sources. A slide year or campaign tag cannot establish delivery or mailing dates. State whether the analysis used a transcript, slides or recording.
+
+Separate the speaker’s claims, verified project facts and proposed adaptations. Check project terminology and behavior against the referenced requirements or implementation. If only catalog metadata is available, cite the field and limit factual claims to its wording. Leave acronyms unexpanded unless verified, because plausible expansions can misrepresent system boundaries.
+
+Tracing an earlier answer
+
+When asked how a fact reached the agent, review the original tool results in order, using session_search with tool messages if necessary. Report the first supporting read, host, path or URL, and field or line. Distinguish supplied context, successful retrieval, later verification and inference. A local reference to a remote file proves neither remote access nor a synchronization route. Mark missing links unknown rather than reconstructing them from the current file.
 
 ## Contradictions
 

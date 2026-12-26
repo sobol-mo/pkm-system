@@ -41,7 +41,7 @@ If already read in the current turn, do not repeat.
 
 ## Routing Rules
 
-- New source, link, forward, quote, screenshot, attachment, "ingest", "добавь в wiki" -> pkm-ingest
+Route by intent before media type. For requests to date, explain or compare a source with project knowledge, use pkm-query without vault writes. For a submission to save or integrate a source, use pkm-ingest.
 - Multimodal source where meaning lives in screenshots, slides, or infographics -> multimodal-source-ingest plus pkm-ingest contract
 - "Что мы знаем", "расскажи про", retrieval from existing wiki -> pkm-query
 - "Проверь wiki", "lint", consistency audit, orphan-page detection -> pkm-lint
